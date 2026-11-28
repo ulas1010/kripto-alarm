@@ -174,24 +174,6 @@
   {
    "sembol": "BTCUSDT",
    "orta": 60450.0,
-   "olay": "kayip",
-   "zaman": "2026-11-27T15:02:10.249761+00:00"
-  },
-  {
-   "sembol": "BTCUSDT",
-   "orta": 58334.681875,
-   "olay": "giris",
-   "zaman": "2026-11-27T15:17:13.742380+00:00"
-  },
-  {
-   "sembol": "SOLUSDT",
-   "orta": 69.405625,
-   "olay": "giris",
-   "zaman": "2026-11-27T15:17:13.742380+00:00"
-  },
-  {
-   "sembol": "BTCUSDT",
-   "orta": 60450.0,
    "olay": "icinde",
    "zaman": "2026-11-27T20:32:03.205150+00:00"
   }
