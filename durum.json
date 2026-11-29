@@ -167,7 +167,8 @@
   "OTE|SOLUSDT|15m|long|2026-11-26T15:00|1",
   "OTE|SOLUSDT|1h|long|2026-11-26T15:00|2",
   "OTE|SOLUSDT|1h|long|2026-11-26T15:00|1",
-  "OTE|SOLUSDT|15m|long|2026-11-29T10:15|1"
+  "OTE|SOLUSDT|15m|long|2026-11-29T10:15|1",
+  "OTE|SOLUSDT|15m|long|2026-11-29T10:15|2"
  ],
  "son_kalp_atisi": "2026-11-26",
  "son_ozet": "2026-11-29",
@@ -183,11 +184,35 @@
    "orta": 60450.0,
    "olay": "giris",
    "zaman": "2026-11-29T13:32:07.329830+00:00"
+  },
+  {
+   "sembol": "SOLUSDT",
+   "orta": 69.405625,
+   "olay": "giris",
+   "zaman": "2026-11-29T22:17:08.648535+00:00"
   }
  ],
  "kagit": {
-  "sayac": 47,
-  "acik": [],
+  "sayac": 48,
+  "acik": [
+   {
+    "no": 48,
+    "sembol": "SOLUSDT",
+    "tf": "15m",
+    "yapi": "ote",
+    "yon": "long",
+    "trend": "yatay / kararsız",
+    "iliski": "yatay piyasa",
+    "giris": 70.23215,
+    "stop": 69.07600000000001,
+    "tp1": 72.89,
+    "rr1": 2.3,
+    "bolge": "Günlük bölge",
+    "teyit": 1,
+    "zayif": 0,
+    "zaman": "2026-11-29T22:00:00+00:00"
+   }
+  ],
   "kapali": [
    {
     "no": 2,
