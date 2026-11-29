@@ -176,46 +176,17 @@
    "orta": 69.405625,
    "olay": "giris",
    "zaman": "2026-11-28T18:02:08.821745+00:00"
+  },
+  {
+   "sembol": "HYPEUSDT",
+   "orta": 60.955,
+   "olay": "giris",
+   "zaman": "2026-11-29T08:32:04.778578+00:00"
   }
  ],
  "kagit": {
   "sayac": 47,
-  "acik": [
-   {
-    "no": 46,
-    "sembol": "SOLUSDT",
-    "tf": "15m",
-    "yapi": "ote",
-    "yon": "long",
-    "trend": "düşüş",
-    "iliski": "trend tersi",
-    "giris": 70.9549,
-    "stop": 69.68742857142857,
-    "tp1": 73.93,
-    "rr1": 2.35,
-    "bolge": "Günlük bölge",
-    "teyit": 1,
-    "zayif": 0,
-    "zaman": "2026-11-27T14:45:00+00:00"
-   },
-   {
-    "no": 47,
-    "sembol": "SOLUSDT",
-    "tf": "1h",
-    "yapi": "ote",
-    "yon": "long",
-    "trend": "düşüş",
-    "iliski": "trend tersi",
-    "giris": 70.9549,
-    "stop": 69.64871428571428,
-    "tp1": 73.93,
-    "rr1": 2.28,
-    "bolge": "Günlük bölge",
-    "teyit": 2,
-    "zayif": 0,
-    "zaman": "2026-11-27T14:00:00+00:00"
-   }
-  ],
+  "acik": [],
   "kapali": [
    {
     "no": 2,
@@ -1012,6 +983,46 @@
     "sonuc": "stop",
     "R": -1.08,
     "kapanis": "2026-11-27T15:02:14.874159+00:00"
+   },
+   {
+    "no": 46,
+    "sembol": "SOLUSDT",
+    "tf": "15m",
+    "yapi": "ote",
+    "yon": "long",
+    "trend": "düşüş",
+    "iliski": "trend tersi",
+    "giris": 70.9549,
+    "stop": 69.68742857142857,
+    "tp1": 73.93,
+    "rr1": 2.35,
+    "bolge": "Günlük bölge",
+    "teyit": 1,
+    "zayif": 0,
+    "zaman": "2026-11-27T14:45:00+00:00",
+    "sonuc": "stop",
+    "R": -1.06,
+    "kapanis": "2026-11-29T08:32:07.261216+00:00"
+   },
+   {
+    "no": 47,
+    "sembol": "SOLUSDT",
+    "tf": "1h",
+    "yapi": "ote",
+    "yon": "long",
+    "trend": "düşüş",
+    "iliski": "trend tersi",
+    "giris": 70.9549,
+    "stop": 69.64871428571428,
+    "tp1": 73.93,
+    "rr1": 2.28,
+    "bolge": "Günlük bölge",
+    "teyit": 2,
+    "zayif": 0,
+    "zaman": "2026-11-27T14:00:00+00:00",
+    "sonuc": "stop",
+    "R": -1.05,
+    "kapanis": "2026-11-29T08:32:07.261216+00:00"
    }
   ]
  },
