@@ -175,16 +175,16 @@
  "son_ozet": "2026-11-30",
  "izleme": [
   {
-   "sembol": "BTCUSDT",
-   "orta": 60450.0,
-   "olay": "giris",
-   "zaman": "2026-11-29T13:32:07.329830+00:00"
-  },
-  {
    "sembol": "SOLUSDT",
    "orta": 69.405625,
    "olay": "giris",
    "zaman": "2026-11-29T22:17:08.648535+00:00"
+  },
+  {
+   "sembol": "BTCUSDT",
+   "orta": 60450.0,
+   "olay": "giris",
+   "zaman": "2026-11-30T13:32:15.103074+00:00"
   }
  ],
  "kagit": {
