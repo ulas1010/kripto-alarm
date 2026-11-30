@@ -175,12 +175,6 @@
  "son_ozet": "2026-11-30",
  "izleme": [
   {
-   "sembol": "SOLUSDT",
-   "orta": 69.405625,
-   "olay": "giris",
-   "zaman": "2026-11-29T22:17:08.648535+00:00"
-  },
-  {
    "sembol": "BTCUSDT",
    "orta": 60450.0,
    "olay": "giris",
