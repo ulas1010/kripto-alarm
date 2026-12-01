@@ -1,0 +1,25 @@
+name: HYPE kontrol (gecici)
+on:
+  push:
+    branches: [hype-kontrol]
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: |
+          python - <<'PY'
+          import ayarlar, tarayici as T
+          a = T.sembol_analiz("HYPEUSDT")
+          print("FIYAT", a["fiyat"], "TREND", a["trend"])
+          for tf in ayarlar.OTE_ZAMAN_DILIMLERI:
+              df = a["ltf"][tf]
+              print(tf, "son mum", df["t"].iloc[-1], "kapanis", df["close"].iloc[-1], "son 24 mum max", df["high"].tail(24).max(), "min", df["low"].tail(24).min())
+              for k in T.ote_tara(df, tf, "HYPEUSDT", a["bolgeler"]):
+                  if k.yon != "short" or k.zaman(k.sweep_i) < "2026-11-30": continue
+                  print(f"  {tf} sweep {k.zaman(k.sweep_i)} seviye {k.seviye:.3f} fitil {k.sweep_fitil:.3f} BOS {k.zaman(k.bos_i)} @ {k.bos_seviye:.3f} dip(fib0) {k.tepe:.3f} | {k.durum} | OTE {k.ote[0]:.3f}-{k.ote[1]:.3f} giris {k.giris:.3f} stop {k.stop:.3f} R {k.rr} | {k.bolge.etiket} {k.bolge.alt:.2f}-{k.bolge.ust:.2f}")
+          PY
