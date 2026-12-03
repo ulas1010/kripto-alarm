@@ -53,5 +53,13 @@
  "son_saat": "2026-12-03T10:00:00+00:00",
  "son_gun_BTCUSDT": "2026-12-02T00:00:00+00:00",
  "son_gun_ETHUSDT": "2026-12-02T00:00:00+00:00",
- "son_ozet": "2026-12-03"
+ "son_ozet": "2026-12-03",
+ "kisisel": {
+  "ETHUSDT:asagi:1450": {
+   "tetik": false
+  },
+  "ETHUSDT:yukari:1899": {
+   "tetik": false
+  }
+ }
 }
