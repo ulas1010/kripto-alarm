@@ -226,6 +226,37 @@ def spot_kontrol(cfg, durum, h1: pd.DataFrame):
 
 
 # ----------------------------------------------------------------------------
+# 1b) Kişisel fiyat alarmları (saatlik mumlar, anında)
+# ----------------------------------------------------------------------------
+def kisisel_kontrol(cfg, durum, veriler):
+    kd = durum.setdefault("kisisel", {})
+    son = durum.get("son_saat")
+    yeniden = cfg["ayarlar"]["spot_yeniden_kurma_yuzde"] / 100
+    for a in cfg.get("kisisel_alarmlar", {}).get("liste", []):
+        sembol, L, asagi = a["sembol"], a["fiyat"], a["yon"] == "asagi"
+        if sembol not in veriler:
+            continue
+        h1 = veriler[sembol]["1h"]
+        yeni = h1[h1["t"] > pd.Timestamp(son)] if son else h1.tail(1)
+        kapanis = float(h1["close"].iloc[-1])
+        anahtar = f"{sembol}:{a['yon']}:{L}"
+        if anahtar not in kd:  # yeni alarm: zaten öte taraftaysak sessizce kurulu say
+            kd[anahtar] = {"tetik": kapanis <= L if asagi else kapanis >= L}
+            continue
+        k = kd[anahtar]
+        if k["tetik"] and (kapanis >= L * (1 + yeniden) if asagi else kapanis <= L * (1 - yeniden)):
+            k["tetik"] = False
+        if k["tetik"] or yeni.empty:
+            continue
+        if (asagi and float(yeni["low"].min()) <= L) or (not asagi and float(yeni["high"].max()) >= L):
+            k.update(tetik=True, zaman=datetime.now(timezone.utc).isoformat())
+            ok = "🔔⬇️" if asagi else "🔔⬆️"
+            fiil = "seviyesine indi" if asagi else "seviyesini geçti"
+            telegram(f"{ok} {a['ad']}\n\n{ADLAR.get(sembol, sembol)} {fmt(L)} {fiil} (şu an {fmt(kapanis)}).\n\n"
+                     f"{a.get('not', '')}")
+
+
+# ----------------------------------------------------------------------------
 # 2) Günlük kapanış kırılımları
 # ----------------------------------------------------------------------------
 def trade_fikri(cfg, giris, stop) -> str:
@@ -344,6 +375,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             sorunlar.append(f"{ADLAR[sembol]} fiyatı alınamadı ({e})")
 
+    kisisel_kontrol(cfg, durum, veriler)
     if "BTCUSDT" in veriler:
         spot_kontrol(cfg, durum, veriler["BTCUSDT"]["1h"])
         durum["son_saat"] = veriler["BTCUSDT"]["1h"]["t"].iloc[-1].isoformat()

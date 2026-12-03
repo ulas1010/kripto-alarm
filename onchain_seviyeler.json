@@ -37,6 +37,16 @@
   ]
  },
 
+ "kisisel_alarmlar": {
+  "_not": "Kişisel fiyat alarmları. yon=asagi: fiyat seviyeye inince, yon=yukari: fiyat seviyeyi geçince (saatlik mum, anında) haber verir. Fiyat %5 uzaklaşınca alarm yeniden kurulur.",
+  "liste": [
+   {"sembol": "ETHUSDT", "fiyat": 1450, "yon": "asagi", "ad": "ETH alım bölgesi",
+    "not": "Burada alım düşüneceğim (6,817 ETH, ortalama 1.899). Örnek: 1 ETH eklersen ortalama 1.842, 2 ETH eklersen 1.797 olur. Önceden belirlediğin tutarı aşma."},
+   {"sembol": "ETHUSDT", "fiyat": 1899, "yon": "yukari", "ad": "ETH başa baş noktan",
+    "not": "Ortalama maliyetin 1.899 (6,817 ETH). Bu seviyenin üstünde pozisyonun kâra geçti."}
+  ]
+ },
+
  "seviyeler": {
   "BTCUSDT": [
    {"fiyat": 86000, "ad": "Spot ETF'lerin ortalama maliyeti", "rol": "direnç", "kaynak": "Barış 23.11"},
