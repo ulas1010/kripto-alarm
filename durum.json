@@ -180,12 +180,6 @@
  "son_ozet": "2026-12-03",
  "izleme": [
   {
-   "sembol": "BTCUSDT",
-   "orta": 60450.0,
-   "olay": "icinde",
-   "zaman": "2026-12-02T14:02:15.970984+00:00"
-  },
-  {
    "sembol": "SOLUSDT",
    "orta": 69.405625,
    "olay": "giris",
