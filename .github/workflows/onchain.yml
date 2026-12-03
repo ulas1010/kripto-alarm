@@ -2,7 +2,7 @@ name: On-chain Uyari
 
 on:
   schedule:
-    # Saatte bir. GitHub zamanlayıcısı bazen atlar; bot kaçırdığı mumları bir sonraki çalışmada yakalar.
+    # Yedek. Asıl tetikleyici alarm.yml (cron-job.org ile 15 dakikada bir) içindeki "On-chain uyarı" adımı.
     - cron: "23 * * * *"
   workflow_dispatch:
     inputs:
@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: onchain-uyari
+  group: kripto-alarm   # alarm.yml ile aynı anda çalışmasın (çift mesaj olmasın)
   cancel-in-progress: false
 
 jobs:

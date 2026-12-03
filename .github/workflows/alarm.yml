@@ -60,13 +60,21 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python canli_cuzdan.py
 
+      - name: On-chain uyarı
+        if: always()
+        continue-on-error: true   # burada hata olsa da alarm botu etkilenmez
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python onchain_uyari.py --mod tara
+
       - name: Gönderilen sinyalleri kaydet
         if: always()
         run: |
-          if [ -n "$(git status --porcelain durum.json canli_cuzdan_durum.json)" ]; then
+          if [ -n "$(git status --porcelain durum.json canli_cuzdan_durum.json onchain_durum.json)" ]; then
             git config user.name "kripto-alarm-bot"
             git config user.email "kripto-alarm-bot@users.noreply.github.com"
-            git add durum.json canli_cuzdan_durum.json
+            git add durum.json canli_cuzdan_durum.json onchain_durum.json
             git commit -m "durum güncellendi"
             git push || (git pull --rebase && git push)
           fi
