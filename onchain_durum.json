@@ -1,40 +1,41 @@
 {
  "onchain": {
   "rp": {
-   "deger": 52846.24278591355,
-   "tarih": "2026-12-01",
+   "deger": 52799.389225683495,
+   "tarih": "2026-12-02",
    "kaynak": "Coin Metrics"
   },
-  "_rp_gun": "2026-12-02",
+  "_rp_gun": "2026-12-03",
   "tmm": {
-   "deger": 77574.98,
-   "tarih": "2026-11-25",
+   "deger": 77473.76,
+   "tarih": "2026-11-26",
    "kaynak": "BGeometrics (7 gün gecikmeli)"
   },
-  "_tmm_gun": "2026-12-02",
+  "_tmm_gun": "2026-12-03",
   "sth_rp": {
-   "deger": 72125.11,
-   "tarih": "2026-11-25",
+   "deger": 72105.03,
+   "tarih": "2026-11-26",
    "kaynak": "BGeometrics (7 gün gecikmeli)"
   },
-  "_sth_rp_gun": "2026-12-02",
+  "_sth_rp_gun": "2026-12-03",
   "lth_rp": {
-   "deger": 48159.81,
-   "tarih": "2026-11-25",
+   "deger": 48152.35,
+   "tarih": "2026-11-26",
    "kaynak": "BGeometrics (7 gün gecikmeli)"
   },
-  "_lth_rp_gun": "2026-12-02"
+  "_lth_rp_gun": "2026-12-03"
  },
  "bg_sayac": {
-  "gun": "2026-12-02",
+  "gun": "2026-12-03",
   "gun_n": 3,
-  "saat": "2026-12-02T17",
+  "saat": "2026-12-03T11",
   "saat_n": 3
  },
  "spot": {
   "Realized Price (piyasanın ortalama maliyeti)": {
-   "tetik": false,
-   "seviye": 53033.202053233894
+   "tetik": true,
+   "seviye": 52799.389225683495,
+   "zaman": "2026-12-03T11:42:14.273322+00:00"
   },
   "MVRV 0.8 (önceki döngü dibi)": {
    "tetik": false,
@@ -49,8 +50,8 @@
    "seviye": 48337.19
   }
  },
- "son_saat": "2026-12-02T16:00:00+00:00",
- "son_gun_BTCUSDT": "2026-12-01T00:00:00+00:00",
- "son_gun_ETHUSDT": "2026-12-01T00:00:00+00:00",
- "son_ozet": "2026-12-02"
+ "son_saat": "2026-12-03T10:00:00+00:00",
+ "son_gun_BTCUSDT": "2026-12-02T00:00:00+00:00",
+ "son_gun_ETHUSDT": "2026-12-02T00:00:00+00:00",
+ "son_ozet": "2026-12-03"
 }
