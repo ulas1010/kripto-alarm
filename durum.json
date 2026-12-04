@@ -182,7 +182,7 @@
   "OTE|SOLUSDT|15m|long|2026-12-03T19:30|2"
  ],
  "son_kalp_atisi": "2026-12-03",
- "son_ozet": "2026-12-03",
+ "son_ozet": "2026-12-04",
  "izleme": [
   {
    "sembol": "BTCUSDT",
@@ -212,23 +212,6 @@
  "kagit": {
   "sayac": 51,
   "acik": [
-   {
-    "no": 50,
-    "sembol": "ETHUSDT",
-    "tf": "15m",
-    "yapi": "ote",
-    "yon": "long",
-    "trend": "düşüş",
-    "iliski": "trend tersi",
-    "giris": 1593.92895,
-    "stop": 1561.959,
-    "tp1": 1665.0,
-    "rr1": 2.22,
-    "bolge": "Günlük bölge",
-    "teyit": 0,
-    "zayif": 1,
-    "zaman": "2026-12-04T02:30:00+00:00"
-   },
    {
     "no": 51,
     "sembol": "SOLUSDT",
@@ -1123,6 +1106,26 @@
     "sonuc": "stop",
     "R": -1.02,
     "kapanis": "2026-12-03T06:17:17.667308+00:00"
+   },
+   {
+    "no": 50,
+    "sembol": "ETHUSDT",
+    "tf": "15m",
+    "yapi": "ote",
+    "yon": "long",
+    "trend": "düşüş",
+    "iliski": "trend tersi",
+    "giris": 1593.92895,
+    "stop": 1561.959,
+    "tp1": 1665.0,
+    "rr1": 2.22,
+    "bolge": "Günlük bölge",
+    "teyit": 0,
+    "zayif": 1,
+    "zaman": "2026-12-04T02:30:00+00:00",
+    "sonuc": "stop",
+    "R": -1.05,
+    "kapanis": "2026-12-04T06:02:14.850064+00:00"
    }
   ]
  },
