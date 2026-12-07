@@ -189,7 +189,7 @@
   "OTE|HYPEUSDT|15m|long|2026-12-06T17:45|2"
  ],
  "son_kalp_atisi": "2026-12-03",
- "son_ozet": "2026-12-06",
+ "son_ozet": "2026-12-07",
  "izleme": [
   {
    "sembol": "HYPEUSDT",
@@ -1186,5 +1186,5 @@
    }
   ]
  },
- "son_haftalik": "2026-W49"
+ "son_haftalik": "2026-W50"
 }
