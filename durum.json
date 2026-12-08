@@ -190,7 +190,14 @@
  ],
  "son_kalp_atisi": "2026-12-03",
  "son_ozet": "2026-12-08",
- "izleme": [],
+ "izleme": [
+  {
+   "sembol": "HYPEUSDT",
+   "orta": 60.955,
+   "olay": "giris",
+   "zaman": "2026-12-08T12:32:05.003725+00:00"
+  }
+ ],
  "kagit": {
   "sayac": 54,
   "acik": [],
