@@ -1,5 +1,15 @@
 {
- "acik": {},
+ "acik": {
+  "META|TURTLE": {
+   "tip": "TURTLE",
+   "durum": "bekliyor",
+   "sinyal_tarih": "2026-12-08",
+   "mesafe": 48.829746035709015,
+   "giris": null,
+   "stop": null,
+   "son_kontrol": "2026-12-08"
+  }
+ },
  "kapali": [
   {
    "varlik": "NVDA",
