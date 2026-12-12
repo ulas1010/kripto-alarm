@@ -1,34 +1,34 @@
 {
  "onchain": {
   "rp": {
-   "deger": 51370.09024681134,
-   "tarih": "2026-12-09",
+   "deger": 51310.418457084415,
+   "tarih": "2026-12-10",
    "kaynak": "Coin Metrics"
   },
-  "_rp_gun": "2026-12-11",
+  "_rp_gun": "2026-12-12",
   "tmm": {
-   "deger": 75957.86,
-   "tarih": "2026-12-04",
+   "deger": 75306.03,
+   "tarih": "2026-12-05",
    "kaynak": "BGeometrics (7 gün gecikmeli)"
   },
-  "_tmm_gun": "2026-12-11",
+  "_tmm_gun": "2026-12-12",
   "sth_rp": {
-   "deger": 68735.35,
-   "tarih": "2026-12-04",
+   "deger": 66969.24,
+   "tarih": "2026-12-05",
    "kaynak": "BGeometrics (7 gün gecikmeli)"
   },
-  "_sth_rp_gun": "2026-12-11",
+  "_sth_rp_gun": "2026-12-12",
   "lth_rp": {
-   "deger": 47725.29,
-   "tarih": "2026-12-04",
+   "deger": 47684.89,
+   "tarih": "2026-12-05",
    "kaynak": "BGeometrics (7 gün gecikmeli)"
   },
-  "_lth_rp_gun": "2026-12-11"
+  "_lth_rp_gun": "2026-12-12"
  },
  "bg_sayac": {
-  "gun": "2026-12-11",
+  "gun": "2026-12-12",
   "gun_n": 3,
-  "saat": "2026-12-11T00",
+  "saat": "2026-12-12T00",
   "saat_n": 3
  },
  "spot": {
@@ -53,9 +53,9 @@
    "zaman": "2026-12-10T09:02:12.648123+00:00"
   }
  },
- "son_saat": "2026-12-11T22:00:00+00:00",
- "son_gun_BTCUSDT": "2026-12-10T00:00:00+00:00",
- "son_gun_ETHUSDT": "2026-12-10T00:00:00+00:00",
+ "son_saat": "2026-12-11T23:00:00+00:00",
+ "son_gun_BTCUSDT": "2026-12-11T00:00:00+00:00",
+ "son_gun_ETHUSDT": "2026-12-11T00:00:00+00:00",
  "son_ozet": "2026-12-11",
  "kisisel": {
   "ETHUSDT:asagi:1450": {
