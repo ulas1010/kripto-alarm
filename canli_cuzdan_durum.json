@@ -7,6 +7,14 @@
    "pos": 8.57,
    "avgPx": 55460.08704969169,
    "lever": 5
+  },
+  "manual|LIT-USDT-SWAP|long": {
+   "account": "manual",
+   "instId": "LIT-USDT-SWAP",
+   "side": "long",
+   "pos": 3761,
+   "avgPx": 2.0005,
+   "lever": 3
   }
  },
  "gorulen": [
@@ -69,5 +77,5 @@
   "manual:4083720545216040964:1794474766652:1796466794763",
   "manual:4004378838276575232:1797003812269:1797131051364"
  ],
- "son_kontrol": "2026-12-13 06:17"
+ "son_kontrol": "2026-12-15 01:47"
 }
