@@ -194,10 +194,11 @@
   "OTE|HYPEUSDT|15m|short|2026-12-16T11:00|1",
   "OTE|HYPEUSDT|15m|short|2026-12-16T11:00|2",
   "OTE|HYPEUSDT|15m|long|2026-12-16T22:00|1",
-  "OTE|HYPEUSDT|1h|long|2026-12-16T16:00|1"
+  "OTE|HYPEUSDT|1h|long|2026-12-16T16:00|1",
+  "OTE|SOLUSDT|1h|long|2026-12-16T18:00|1"
  ],
  "son_kalp_atisi": "2026-12-17",
- "son_ozet": "2026-12-16",
+ "son_ozet": "2026-12-17",
  "izleme": [
   {
    "sembol": "XAUUSDT",
