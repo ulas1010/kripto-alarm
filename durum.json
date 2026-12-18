@@ -202,7 +202,14 @@
  ],
  "son_kalp_atisi": "2026-12-17",
  "son_ozet": "2026-12-18",
- "izleme": [],
+ "izleme": [
+  {
+   "sembol": "XAUUSDT",
+   "orta": 3651.04625,
+   "olay": "giris",
+   "zaman": "2026-12-18T09:17:22.126315+00:00"
+  }
+ ],
  "kagit": {
   "sayac": 58,
   "acik": [
