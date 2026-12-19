@@ -7,26 +7,28 @@
    "mesafe": 48.829746035709015,
    "giris": 661.9500122070312,
    "stop": 613.1202661713222,
-   "son_kontrol": "2026-12-17",
+   "son_kontrol": "2026-12-18",
    "giris_tarih": "2026-12-09"
   },
   "AVGO|TURTLE": {
    "tip": "TURTLE",
-   "durum": "bekliyor",
+   "durum": "acik",
    "sinyal_tarih": "2026-12-17",
    "mesafe": 37.300788436663716,
-   "giris": null,
-   "stop": null,
-   "son_kontrol": "2026-12-17"
+   "giris": 385.5899963378906,
+   "stop": 348.2892079012269,
+   "son_kontrol": "2026-12-18",
+   "giris_tarih": "2026-12-18"
   },
   "MU|TURTLE": {
    "tip": "TURTLE",
-   "durum": "bekliyor",
+   "durum": "acik",
    "sinyal_tarih": "2026-12-17",
    "mesafe": 123.57912927293253,
-   "giris": null,
-   "stop": null,
-   "son_kontrol": "2026-12-17"
+   "giris": 797.8800048828125,
+   "stop": 674.30087560988,
+   "son_kontrol": "2026-12-18",
+   "giris_tarih": "2026-12-18"
   }
  },
  "kapali": [
