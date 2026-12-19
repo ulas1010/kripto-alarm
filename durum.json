@@ -206,18 +206,6 @@
  "son_ozet": "2026-12-19",
  "izleme": [
   {
-   "sembol": "ETHUSDT",
-   "orta": 1539.929375,
-   "olay": "giris",
-   "zaman": "2026-12-18T22:02:17.782435+00:00"
-  },
-  {
-   "sembol": "SOLUSDT",
-   "orta": 58.648125,
-   "olay": "giris",
-   "zaman": "2026-12-18T22:02:17.782435+00:00"
-  },
-  {
    "sembol": "BTCUSDT",
    "orta": 46163.4515,
    "olay": "giris",
