@@ -210,7 +210,8 @@
   "OTE|SOLUSDT|1h|long|2026-12-20T03:00|2",
   "OTE|BTCUSDT|1h|long|2026-12-20T14:00|1",
   "OTE|HYPEUSDT|1h|long|2026-12-20T14:00|1",
-  "OTE|HYPEUSDT|15m|long|2026-12-20T14:45|1"
+  "OTE|HYPEUSDT|15m|long|2026-12-20T14:45|1",
+  "OTE|BTCUSDT|1h|long|2026-12-20T14:00|2"
  ],
  "son_kalp_atisi": "2026-12-17",
  "son_ozet": "2026-12-20",
@@ -247,7 +248,7 @@
   }
  ],
  "kagit": {
-  "sayac": 62,
+  "sayac": 63,
   "acik": [
    {
     "no": 62,
@@ -265,6 +266,23 @@
     "teyit": 0,
     "zayif": 1,
     "zaman": "2026-12-20T14:00:00+00:00"
+   },
+   {
+    "no": 63,
+    "sembol": "BTCUSDT",
+    "tf": "1h",
+    "yapi": "ote",
+    "yon": "long",
+    "trend": "yatay / kararsız",
+    "iliski": "yatay piyasa",
+    "giris": 46224.441,
+    "stop": 45861.18035714285,
+    "tp1": 46999.8,
+    "rr1": 2.13,
+    "bolge": "4 saatlik bölge",
+    "teyit": 0,
+    "zayif": 1,
+    "zaman": "2026-12-20T21:00:00+00:00"
    }
   ],
   "kapali": [
