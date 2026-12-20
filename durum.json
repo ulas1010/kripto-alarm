@@ -217,12 +217,6 @@
  "son_ozet": "2026-12-20",
  "izleme": [
   {
-   "sembol": "ETHUSDT",
-   "orta": 1539.929375,
-   "olay": "giris",
-   "zaman": "2026-12-19T22:17:27.001278+00:00"
-  },
-  {
    "sembol": "XAGUSDT",
    "orta": 42.57025,
    "olay": "giris",
