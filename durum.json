@@ -204,7 +204,9 @@
   "OTE|BTCUSDT|15m|long|2026-12-20T10:15|1",
   "OTE|ETHUSDT|15m|long|2026-12-20T11:00|1",
   "OTE|ETHUSDT|15m|long|2026-12-20T03:00|1",
-  "OTE|SOLUSDT|1h|long|2026-12-20T03:00|1"
+  "OTE|SOLUSDT|1h|long|2026-12-20T03:00|1",
+  "OTE|BTCUSDT|15m|long|2026-12-20T10:15|2",
+  "OTE|ETHUSDT|15m|long|2026-12-20T03:00|2"
  ],
  "son_kalp_atisi": "2026-12-17",
  "son_ozet": "2026-12-20",
@@ -226,10 +228,16 @@
    "orta": 58.648125,
    "olay": "giris",
    "zaman": "2026-12-20T03:17:08.783558+00:00"
+  },
+  {
+   "sembol": "BTCUSDT",
+   "orta": 46163.4515,
+   "olay": "giris",
+   "zaman": "2026-12-20T14:17:23.263969+00:00"
   }
  ],
  "kagit": {
-  "sayac": 59,
+  "sayac": 61,
   "acik": [],
   "kapali": [
    {
@@ -1307,6 +1315,44 @@
     "sonuc": "stop",
     "R": -1.12,
     "kapanis": "2026-12-19T17:32:09.333134+00:00"
+   },
+   {
+    "no": 60,
+    "sembol": "BTCUSDT",
+    "tf": "15m",
+    "yapi": "ote",
+    "yon": "long",
+    "trend": "yatay / kararsız",
+    "iliski": "yatay piyasa",
+    "giris": 46610.50675,
+    "stop": 46245.387571428575,
+    "tp1": 47442.16,
+    "rr1": 2.28,
+    "bolge": "4 saatlik bölge",
+    "ayni_mum": true,
+    "zaman": "2026-12-20T14:00:00+00:00",
+    "sonuc": "stop",
+    "R": -1.13,
+    "kapanis": "2026-12-20T14:17:26.205577+00:00"
+   },
+   {
+    "no": 61,
+    "sembol": "ETHUSDT",
+    "tf": "15m",
+    "yapi": "ote",
+    "yon": "long",
+    "trend": "yükseliş",
+    "iliski": "trend yönünde",
+    "giris": 1546.0169,
+    "stop": 1533.6371428571429,
+    "tp1": 1574.09,
+    "rr1": 2.27,
+    "bolge": "Günlük bölge",
+    "ayni_mum": true,
+    "zaman": "2026-12-20T14:00:00+00:00",
+    "sonuc": "stop",
+    "R": -1.12,
+    "kapanis": "2026-12-20T14:17:26.225545+00:00"
    }
   ]
  },
