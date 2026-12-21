@@ -7,6 +7,14 @@
    "pos": 13.25,
    "avgPx": 50953.12800119681,
    "lever": 5
+  },
+  "manual|ANTHROPIC-USDT-SWAP|short": {
+   "account": "manual",
+   "instId": "ANTHROPIC-USDT-SWAP",
+   "side": "short",
+   "pos": 24.475,
+   "avgPx": 142.8,
+   "lever": 1
   }
  },
  "gorulen": [
@@ -75,5 +83,5 @@
   "manual:4195466612474720257:1797537048551:1797864081347",
   "manual:4195466612474720257:1797537048551:1797868668698"
  ],
- "son_kontrol": "2026-12-21 19:17"
+ "son_kontrol": "2026-12-21 20:02"
 }
