@@ -216,7 +216,7 @@
   "OTE|HYPEUSDT|1h|long|2026-12-20T14:00|2"
  ],
  "son_kalp_atisi": "2026-12-17",
- "son_ozet": "2026-12-20",
+ "son_ozet": "2026-12-21",
  "izleme": [
   {
    "sembol": "BTCUSDT",
@@ -1443,5 +1443,5 @@
    }
   ]
  },
- "son_haftalik": "2026-W51"
+ "son_haftalik": "2026-W52"
 }
