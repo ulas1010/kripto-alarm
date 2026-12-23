@@ -218,7 +218,8 @@
   "OTE|SOLUSDT|15m|short|2026-12-22T03:00|1",
   "OTE|SOLUSDT|15m|short|2026-12-22T03:00|2",
   "OTE|SOLUSDT|4h|short|2026-12-20T12:00|2",
-  "OTE|SOLUSDT|15m|long|2026-12-23T05:15|1"
+  "OTE|SOLUSDT|15m|long|2026-12-23T05:15|1",
+  "OTE|SOLUSDT|15m|long|2026-12-23T05:15|2"
  ],
  "son_kalp_atisi": "2026-12-17",
  "son_ozet": "2026-12-23",
@@ -273,8 +274,26 @@
   }
  ],
  "kagit": {
-  "sayac": 67,
-  "acik": [],
+  "sayac": 68,
+  "acik": [
+   {
+    "no": 68,
+    "sembol": "SOLUSDT",
+    "tf": "15m",
+    "yapi": "ote",
+    "yon": "long",
+    "trend": "yatay / kararsız",
+    "iliski": "yatay piyasa",
+    "giris": 58.5558,
+    "stop": 58.16307142857143,
+    "tp1": 59.43,
+    "rr1": 2.23,
+    "bolge": "4 saatlik bölge",
+    "teyit": 0,
+    "zayif": 1,
+    "zaman": "2026-12-23T13:30:00+00:00"
+   }
+  ],
   "kapali": [
    {
     "no": 2,
