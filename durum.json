@@ -217,7 +217,8 @@
   "OTE|SOLUSDT|4h|short|2026-12-20T12:00|1",
   "OTE|SOLUSDT|15m|short|2026-12-22T03:00|1",
   "OTE|SOLUSDT|15m|short|2026-12-22T03:00|2",
-  "OTE|SOLUSDT|4h|short|2026-12-20T12:00|2"
+  "OTE|SOLUSDT|4h|short|2026-12-20T12:00|2",
+  "OTE|SOLUSDT|15m|long|2026-12-23T05:15|1"
  ],
  "son_kalp_atisi": "2026-12-17",
  "son_ozet": "2026-12-23",
@@ -263,6 +264,12 @@
    "orta": 65.079875,
    "olay": "giris",
    "zaman": "2026-12-23T05:17:14.575482+00:00"
+  },
+  {
+   "sembol": "XAGUSDT",
+   "orta": 41.79925,
+   "olay": "giris",
+   "zaman": "2026-12-23T07:47:12.314480+00:00"
   }
  ],
  "kagit": {
