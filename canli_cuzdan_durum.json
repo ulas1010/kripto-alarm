@@ -1,5 +1,13 @@
 {
  "pozisyonlar": {
+  "manual|ANTHROPIC-USDT-SWAP|short": {
+   "account": "manual",
+   "instId": "ANTHROPIC-USDT-SWAP",
+   "side": "short",
+   "pos": 76.576,
+   "avgPx": 150.1100112306728,
+   "lever": 1
+  },
   "manual|BTC-USDT-SWAP|long": {
    "account": "manual",
    "instId": "BTC-USDT-SWAP",
@@ -7,14 +15,6 @@
    "pos": 13.25,
    "avgPx": 50953.12800119681,
    "lever": 5
-  },
-  "manual|ANTHROPIC-USDT-SWAP|short": {
-   "account": "manual",
-   "instId": "ANTHROPIC-USDT-SWAP",
-   "side": "short",
-   "pos": 57.587,
-   "avgPx": 147.51492524354455,
-   "lever": 1
   }
  },
  "gorulen": [
@@ -83,5 +83,5 @@
   "manual:4195466612474720257:1797537048551:1797864081347",
   "manual:4195466612474720257:1797537048551:1797868668698"
  ],
- "son_kontrol": "2026-12-23 18:17"
+ "son_kontrol": "2026-12-24 11:02"
 }
