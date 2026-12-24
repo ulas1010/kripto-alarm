@@ -47,13 +47,13 @@
    "seviye": 62159.8115
   },
   "Uzun vadecilerin maliyeti": {
-   "tetik": true,
+   "tetik": false,
    "seviye": 47825.41,
    "yaklasma": "2026-12-10T08:02:18.020173+00:00",
    "zaman": "2026-12-10T09:02:12.648123+00:00"
   }
  },
- "son_saat": "2026-12-24T13:00:00+00:00",
+ "son_saat": "2026-12-24T14:00:00+00:00",
  "son_gun_BTCUSDT": "2026-12-23T00:00:00+00:00",
  "son_gun_ETHUSDT": "2026-12-23T00:00:00+00:00",
  "son_ozet": "2026-12-24",
