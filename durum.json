@@ -236,12 +236,6 @@
  "son_ozet": "2026-12-24",
  "izleme": [
   {
-   "sembol": "SOLUSDT",
-   "orta": 58.648125,
-   "olay": "giris",
-   "zaman": "2026-12-23T21:17:16.954485+00:00"
-  },
-  {
    "sembol": "XAGUSDT",
    "orta": 42.57025,
    "olay": "giris",
