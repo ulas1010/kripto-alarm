@@ -225,7 +225,8 @@
   "OTE|ETHUSDT|15m|short|2026-12-23T07:15|2",
   "OTE|HYPEUSDT|1h|long|2026-12-23T14:00|1",
   "OTE|SOLUSDT|15m|long|2026-12-23T14:30|1",
-  "OTE|SOLUSDT|1h|long|2026-12-23T15:00|1"
+  "OTE|SOLUSDT|1h|long|2026-12-23T15:00|1",
+  "OTE|HYPEUSDT|15m|short|2026-12-24T08:30|1"
  ],
  "son_kalp_atisi": "2026-12-24",
  "son_ozet": "2026-12-24",
