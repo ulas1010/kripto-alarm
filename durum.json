@@ -263,25 +263,7 @@
  ],
  "kagit": {
   "sayac": 72,
-  "acik": [
-   {
-    "no": 72,
-    "sembol": "HYPEUSDT",
-    "tf": "15m",
-    "yapi": "ote",
-    "yon": "short",
-    "trend": "yükseliş",
-    "iliski": "trend tersi",
-    "giris": 69.4413,
-    "stop": 70.03814285714286,
-    "tp1": 68.13,
-    "rr1": 2.2,
-    "bolge": "Günlük bölge",
-    "teyit": 0,
-    "zayif": 1,
-    "zaman": "2026-12-24T21:30:00+00:00"
-   }
-  ],
+  "acik": [],
   "kapali": [
    {
     "no": 2,
@@ -1595,6 +1577,26 @@
     "sonuc": "stop",
     "R": -1.11,
     "kapanis": "2026-12-24T18:32:19.160893+00:00"
+   },
+   {
+    "no": 72,
+    "sembol": "HYPEUSDT",
+    "tf": "15m",
+    "yapi": "ote",
+    "yon": "short",
+    "trend": "yükseliş",
+    "iliski": "trend tersi",
+    "giris": 69.4413,
+    "stop": 70.03814285714286,
+    "tp1": 68.13,
+    "rr1": 2.2,
+    "bolge": "Günlük bölge",
+    "teyit": 0,
+    "zayif": 1,
+    "zaman": "2026-12-24T21:30:00+00:00",
+    "sonuc": "stop",
+    "R": -1.12,
+    "kapanis": "2026-12-24T22:32:17.427362+00:00"
    }
   ]
  },
