@@ -231,12 +231,6 @@
  "son_ozet": "2026-12-23",
  "izleme": [
   {
-   "sembol": "HYPEUSDT",
-   "orta": 65.079875,
-   "olay": "giris",
-   "zaman": "2026-12-23T05:17:14.575482+00:00"
-  },
-  {
    "sembol": "XAGUSDT",
    "orta": 41.79925,
    "olay": "giris",
