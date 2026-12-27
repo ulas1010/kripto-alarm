@@ -233,17 +233,13 @@
   "OTE|HYPEUSDT|15m|short|2026-12-24T17:15|1",
   "OTE|HYPEUSDT|15m|short|2026-12-24T17:15|2",
   "OTE|HYPEUSDT|15m|short|2026-12-25T06:00|2",
-  "OTE|HYPEUSDT|15m|short|2026-12-25T06:00|1"
+  "OTE|HYPEUSDT|15m|short|2026-12-25T06:00|1",
+  "OTE|ETHUSDT|15m|short|2026-12-27T11:45|1",
+  "OTE|SOLUSDT|15m|short|2026-12-27T11:45|1"
  ],
  "son_kalp_atisi": "2026-12-24",
  "son_ozet": "2026-12-27",
  "izleme": [
-  {
-   "sembol": "HYPEUSDT",
-   "orta": 70.675375,
-   "olay": "giris",
-   "zaman": "2026-12-26T13:47:05.002129+00:00"
-  },
   {
    "sembol": "SOLUSDT",
    "orta": 60.855000000000004,
