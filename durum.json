@@ -253,6 +253,12 @@
    "orta": 1616.3443750000001,
    "olay": "giris",
    "zaman": "2026-12-27T12:02:15.099163+00:00"
+  },
+  {
+   "sembol": "HYPEUSDT",
+   "orta": 70.675375,
+   "olay": "giris",
+   "zaman": "2026-12-27T14:47:11.370755+00:00"
   }
  ],
  "kagit": {
@@ -272,23 +278,6 @@
     "rr1": 2.26,
     "bolge": "4 saatlik bölge",
     "teyit": 1,
-    "zayif": 1,
-    "zaman": "2026-12-27T14:00:00+00:00"
-   },
-   {
-    "no": 75,
-    "sembol": "SOLUSDT",
-    "tf": "15m",
-    "yapi": "ote",
-    "yon": "short",
-    "trend": "yatay / kararsız",
-    "iliski": "yatay piyasa",
-    "giris": 60.420249999999996,
-    "stop": 60.752071428571426,
-    "tp1": 59.68,
-    "rr1": 2.23,
-    "bolge": "Günlük bölge",
-    "teyit": 0,
     "zayif": 1,
     "zaman": "2026-12-27T14:00:00+00:00"
    }
@@ -1646,6 +1635,26 @@
     "sonuc": "hedef1",
     "R": 2.21,
     "kapanis": "2026-12-26T04:17:34.143746+00:00"
+   },
+   {
+    "no": 75,
+    "sembol": "SOLUSDT",
+    "tf": "15m",
+    "yapi": "ote",
+    "yon": "short",
+    "trend": "yatay / kararsız",
+    "iliski": "yatay piyasa",
+    "giris": 60.420249999999996,
+    "stop": 60.752071428571426,
+    "tp1": 59.68,
+    "rr1": 2.23,
+    "bolge": "Günlük bölge",
+    "teyit": 0,
+    "zayif": 1,
+    "zaman": "2026-12-27T14:00:00+00:00",
+    "sonuc": "stop",
+    "R": -1.18,
+    "kapanis": "2026-12-27T14:47:15.239470+00:00"
    }
   ]
  },
