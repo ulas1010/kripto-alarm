@@ -239,7 +239,8 @@
   "OTE|ETHUSDT|15m|short|2026-12-27T11:45|2",
   "OTE|SOLUSDT|15m|short|2026-12-27T11:45|2",
   "OTE|BTCUSDT|1h|long|2026-12-26T10:00|1",
-  "OTE|BTCUSDT|1h|long|2026-12-26T10:00|2"
+  "OTE|BTCUSDT|1h|long|2026-12-26T10:00|2",
+  "OTE|ETHUSDT|15m|short|2026-12-27T17:45|1"
  ],
  "son_kalp_atisi": "2026-12-24",
  "son_ozet": "2026-12-27",
@@ -267,6 +268,18 @@
    "orta": 48577.5275,
    "olay": "giris",
    "zaman": "2026-12-27T23:32:16.568913+00:00"
+  },
+  {
+   "sembol": "ETHUSDT",
+   "orta": 1544.3407499999998,
+   "olay": "giris",
+   "zaman": "2026-12-28T02:02:24.458349+00:00"
+  },
+  {
+   "sembol": "XAGUSDT",
+   "orta": 41.79925,
+   "olay": "giris",
+   "zaman": "2026-12-28T02:02:24.458349+00:00"
   }
  ],
  "kagit": {
