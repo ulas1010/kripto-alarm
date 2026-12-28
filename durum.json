@@ -284,25 +284,7 @@
  ],
  "kagit": {
   "sayac": 76,
-  "acik": [
-   {
-    "no": 76,
-    "sembol": "BTCUSDT",
-    "tf": "1h",
-    "yapi": "ote",
-    "yon": "long",
-    "trend": "yatay / kararsız",
-    "iliski": "yatay piyasa",
-    "giris": 49198.73055,
-    "stop": 48653.2775,
-    "tp1": 50419.29,
-    "rr1": 2.24,
-    "bolge": "4 saatlik bölge",
-    "teyit": 1,
-    "zayif": 0,
-    "zaman": "2026-12-27T23:00:00+00:00"
-   }
-  ],
+  "acik": [],
   "kapali": [
    {
     "no": 2,
@@ -1696,6 +1678,26 @@
     "sonuc": "stop",
     "R": -1.14,
     "kapanis": "2026-12-27T18:02:10.751601+00:00"
+   },
+   {
+    "no": 76,
+    "sembol": "BTCUSDT",
+    "tf": "1h",
+    "yapi": "ote",
+    "yon": "long",
+    "trend": "yatay / kararsız",
+    "iliski": "yatay piyasa",
+    "giris": 49198.73055,
+    "stop": 48653.2775,
+    "tp1": 50419.29,
+    "rr1": 2.24,
+    "bolge": "4 saatlik bölge",
+    "teyit": 1,
+    "zayif": 0,
+    "zaman": "2026-12-27T23:00:00+00:00",
+    "sonuc": "stop",
+    "R": -1.09,
+    "kapanis": "2026-12-28T02:32:25.801774+00:00"
    }
   ]
  },
