@@ -240,7 +240,8 @@
   "OTE|SOLUSDT|15m|short|2026-12-27T11:45|2",
   "OTE|BTCUSDT|1h|long|2026-12-26T10:00|1",
   "OTE|BTCUSDT|1h|long|2026-12-26T10:00|2",
-  "OTE|ETHUSDT|15m|short|2026-12-27T17:45|1"
+  "OTE|ETHUSDT|15m|short|2026-12-27T17:45|1",
+  "OTE|SOLUSDT|4h|short|2026-12-25T08:00|1"
  ],
  "son_kalp_atisi": "2026-12-24",
  "son_ozet": "2026-12-27",
