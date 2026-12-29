@@ -310,25 +310,7 @@
  ],
  "kagit": {
   "sayac": 78,
-  "acik": [
-   {
-    "no": 78,
-    "sembol": "ETHUSDT",
-    "tf": "15m",
-    "yapi": "ote",
-    "yon": "long",
-    "trend": "yükseliş",
-    "iliski": "trend yönünde",
-    "giris": 1548.6661,
-    "stop": 1531.8005,
-    "tp1": 1587.85,
-    "rr1": 2.32,
-    "bolge": "Günlük bölge",
-    "teyit": 1,
-    "zayif": 0,
-    "zaman": "2026-12-29T08:00:00+00:00"
-   }
-  ],
+  "acik": [],
   "kapali": [
    {
     "no": 2,
@@ -1762,6 +1744,26 @@
     "sonuc": "hedef1",
     "R": 2.07,
     "kapanis": "2026-12-28T15:47:14.792646+00:00"
+   },
+   {
+    "no": 78,
+    "sembol": "ETHUSDT",
+    "tf": "15m",
+    "yapi": "ote",
+    "yon": "long",
+    "trend": "yükseliş",
+    "iliski": "trend yönünde",
+    "giris": 1548.6661,
+    "stop": 1531.8005,
+    "tp1": 1587.85,
+    "rr1": 2.32,
+    "bolge": "Günlük bölge",
+    "teyit": 1,
+    "zayif": 0,
+    "zaman": "2026-12-29T08:00:00+00:00",
+    "sonuc": "stop",
+    "R": -1.09,
+    "kapanis": "2026-12-29T18:17:15.407386+00:00"
    }
   ]
  },
