@@ -254,12 +254,6 @@
  "son_ozet": "2026-12-29",
  "izleme": [
   {
-   "sembol": "XAGUSDT",
-   "orta": 41.79925,
-   "olay": "giris",
-   "zaman": "2026-12-29T02:17:20.268114+00:00"
-  },
-  {
    "sembol": "BTCUSDT",
    "orta": 48577.5275,
    "olay": "giris",
