@@ -252,20 +252,8 @@
   "OTE|ETHUSDT|15m|long|2026-12-30T04:00|1"
  ],
  "son_kalp_atisi": "2026-12-24",
- "son_ozet": "2026-12-29",
+ "son_ozet": "2026-12-30",
  "izleme": [
-  {
-   "sembol": "BTCUSDT",
-   "orta": 48577.5275,
-   "olay": "giris",
-   "zaman": "2026-12-29T06:02:13.250512+00:00"
-  },
-  {
-   "sembol": "XAUUSDT",
-   "orta": 3643.25,
-   "olay": "giris",
-   "zaman": "2026-12-29T06:02:13.250512+00:00"
-  },
   {
    "sembol": "ETHUSDT",
    "orta": 1544.3407499999998,
