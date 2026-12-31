@@ -270,12 +270,6 @@
  "son_ozet": "2026-12-31",
  "izleme": [
   {
-   "sembol": "SOLUSDT",
-   "orta": 58.595749999999995,
-   "olay": "giris",
-   "zaman": "2026-12-30T22:01:04.072805+00:00"
-  },
-  {
    "sembol": "HYPEUSDT",
    "orta": 65.079875,
    "olay": "giris",
