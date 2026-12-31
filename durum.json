@@ -262,7 +262,8 @@
   "OTE|HYPEUSDT|1h|long|2026-12-29T17:00|1",
   "OTE|HYPEUSDT|4h|short|2026-12-27T16:00|2",
   "OTE|SOLUSDT|1h|short|2026-12-31T12:00|1",
-  "OTE|SOLUSDT|15m|long|2026-12-30T19:30|2"
+  "OTE|SOLUSDT|15m|long|2026-12-30T19:30|2",
+  "OTE|SOLUSDT|1h|long|2026-12-30T18:00|2"
  ],
  "son_kalp_atisi": "2026-12-31",
  "son_ozet": "2026-12-31",
@@ -341,7 +342,7 @@
   }
  ],
  "kagit": {
-  "sayac": 83,
+  "sayac": 84,
   "acik": [
    {
     "no": 83,
@@ -355,6 +356,23 @@
     "stop": 58.42485714285714,
     "tp1": 63.07,
     "rr1": 2.31,
+    "bolge": "4 saatlik bölge",
+    "teyit": 0,
+    "zayif": 1,
+    "zaman": "2026-12-31T16:00:00+00:00"
+   },
+   {
+    "no": 84,
+    "sembol": "SOLUSDT",
+    "tf": "1h",
+    "yapi": "ote",
+    "yon": "long",
+    "trend": "yatay / kararsız",
+    "iliski": "yatay piyasa",
+    "giris": 59.827,
+    "stop": 58.40407142857143,
+    "tp1": 63.07,
+    "rr1": 2.28,
     "bolge": "4 saatlik bölge",
     "teyit": 0,
     "zayif": 1,
