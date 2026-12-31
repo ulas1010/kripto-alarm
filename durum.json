@@ -260,7 +260,8 @@
   "OTE|SOLUSDT|4h|long|2026-12-30T16:00|1",
   "OTE|SOLUSDT|4h|short|2026-12-25T08:00|2",
   "OTE|HYPEUSDT|1h|long|2026-12-29T17:00|1",
-  "OTE|HYPEUSDT|4h|short|2026-12-27T16:00|2"
+  "OTE|HYPEUSDT|4h|short|2026-12-27T16:00|2",
+  "OTE|SOLUSDT|1h|short|2026-12-31T12:00|1"
  ],
  "son_kalp_atisi": "2026-12-31",
  "son_ozet": "2026-12-31",
