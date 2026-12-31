@@ -7,7 +7,7 @@
    "mesafe": 48.829746035709015,
    "giris": 661.9500122070312,
    "stop": 613.1202661713222,
-   "son_kontrol": "2026-12-29",
+   "son_kontrol": "2026-12-30",
    "giris_tarih": "2026-12-09"
   },
   "AVGO|TURTLE": {
@@ -17,17 +17,7 @@
    "mesafe": 37.300788436663716,
    "giris": 385.5899963378906,
    "stop": 348.2892079012269,
-   "son_kontrol": "2026-12-29",
-   "giris_tarih": "2026-12-18"
-  },
-  "MU|TURTLE": {
-   "tip": "TURTLE",
-   "durum": "cikis_bekliyor",
-   "sinyal_tarih": "2026-12-17",
-   "mesafe": 123.57912927293253,
-   "giris": 797.8800048828125,
-   "stop": 674.30087560988,
-   "son_kontrol": "2026-12-29",
+   "son_kontrol": "2026-12-30",
    "giris_tarih": "2026-12-18"
   }
  },
@@ -84,6 +74,20 @@
    "son_kontrol": "2026-11-19",
    "sonuc_R": 1.5,
    "kapanis": "2026-11-20"
+  },
+  {
+   "varlik": "MU",
+   "tip": "TURTLE",
+   "durum": "cikis_bekliyor",
+   "sinyal_tarih": "2026-12-17",
+   "mesafe": 123.57912927293253,
+   "giris": 797.8800048828125,
+   "stop": 674.30087560988,
+   "son_kontrol": "2026-12-30",
+   "giris_tarih": "2026-12-18",
+   "cikis": 716.280029296875,
+   "kapanis": "2026-12-30",
+   "sonuc_pct": -10.43
   }
  ]
 }
