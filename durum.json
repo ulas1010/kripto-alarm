@@ -261,7 +261,8 @@
   "OTE|SOLUSDT|4h|short|2026-12-25T08:00|2",
   "OTE|HYPEUSDT|1h|long|2026-12-29T17:00|1",
   "OTE|HYPEUSDT|4h|short|2026-12-27T16:00|2",
-  "OTE|SOLUSDT|1h|short|2026-12-31T12:00|1"
+  "OTE|SOLUSDT|1h|short|2026-12-31T12:00|1",
+  "OTE|SOLUSDT|15m|long|2026-12-30T19:30|2"
  ],
  "son_kalp_atisi": "2026-12-31",
  "son_ozet": "2026-12-31",
@@ -331,11 +332,35 @@
    "orta": 60.855000000000004,
    "olay": "giris",
    "zaman": "2026-12-31T15:02:06.936054+00:00"
+  },
+  {
+   "sembol": "BTCUSDT",
+   "orta": 48849.573625000005,
+   "olay": "giris",
+   "zaman": "2026-12-31T16:17:08.359135+00:00"
   }
  ],
  "kagit": {
-  "sayac": 82,
-  "acik": [],
+  "sayac": 83,
+  "acik": [
+   {
+    "no": 83,
+    "sembol": "SOLUSDT",
+    "tf": "15m",
+    "yapi": "ote",
+    "yon": "long",
+    "trend": "yatay / kararsız",
+    "iliski": "yatay piyasa",
+    "giris": 59.827,
+    "stop": 58.42485714285714,
+    "tp1": 63.07,
+    "rr1": 2.31,
+    "bolge": "4 saatlik bölge",
+    "teyit": 0,
+    "zayif": 1,
+    "zaman": "2026-12-31T16:00:00+00:00"
+   }
+  ],
   "kapali": [
    {
     "no": 2,
