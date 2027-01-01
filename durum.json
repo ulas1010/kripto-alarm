@@ -270,12 +270,6 @@
  "son_ozet": "2027-01-01",
  "izleme": [
   {
-   "sembol": "BTCUSDT",
-   "orta": 48849.573625000005,
-   "olay": "giris",
-   "zaman": "2026-12-31T16:17:08.359135+00:00"
-  },
-  {
    "sembol": "ETHUSDT",
    "orta": 1612.097125,
    "olay": "giris",
