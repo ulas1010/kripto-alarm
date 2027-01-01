@@ -270,12 +270,6 @@
  "son_ozet": "2026-12-31",
  "izleme": [
   {
-   "sembol": "BTCUSDT",
-   "orta": 50489.759625,
-   "olay": "giris",
-   "zaman": "2026-12-31T01:47:21.061460+00:00"
-  },
-  {
    "sembol": "HYPEUSDT",
    "orta": 70.675375,
    "olay": "giris",
