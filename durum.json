@@ -274,12 +274,6 @@
  "son_ozet": "2027-01-02",
  "izleme": [
   {
-   "sembol": "HYPEUSDT",
-   "orta": 70.675375,
-   "olay": "giris",
-   "zaman": "2027-01-01T11:32:09.612254+00:00"
-  },
-  {
    "sembol": "ETHUSDT",
    "orta": 1544.3407499999998,
    "olay": "giris",
